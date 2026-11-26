@@ -1,0 +1,614 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content=" Luan Tech IT Support Desk - Campus Technology Support System">
+
+    <title>IT Support Desk | Campus Support System</title>
+
+    <link rel="stylesheet" href="./css/styles.css">
+
+    <script type="module" src="./js/app.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header">
+
+        <div class="header-container">
+
+            <a href="#home" class="brand">
+
+                <img
+                    src="./assets/logo.jpeg"
+                    alt="Luan Tech Logo"
+                    class="luantech-logo"
+                >
+
+                <div class="brand-text">
+                    <h1>IT Support Desk</h1>
+                    <p>Campus Technology Support System</p>
+                    <small>Powered by Luan Tech</small>
+                </div>
+
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+
+                <a href="#home">Home</a>
+
+                <a href="#manage">Manage Records</a>
+
+                <a href="#about">About</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="container" id="home">
+
+        <!-- INTRODUCTION -->
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <span class="hero-label">CAMPUS TECHNOLOGY SUPPORT</span>
+
+                <h2>Welcome to IT Support Desk</h2>
+
+                <p>
+                    A simple request management system that helps students
+                    and staff report technical problems, monitor their
+                    progress and manage IT support requests.
+                </p>
+
+                <a href="#manage" class="primary-link">
+                    Manage Support Requests
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- DASHBOARD -->
+        <section class="dashboard-section" id="dashboard">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>Dashboard Overview</h2>
+
+                    <p>
+                        Monitor the current status of support tickets.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-grid">
+
+                <!-- TOTAL TICKETS -->
+                <article class="dashboard-card">
+
+                    
+
+                    <div>
+                        <p>Total Tickets</p>
+                        <h3 id="total-count">0</h3>
+                    </div>
+
+                </article>
+
+
+                <!-- PENDING -->
+                <article class="dashboard-card">
+
+                   
+
+                    <div>
+                        <p>Pending</p>
+                        <h3 id="pending-count">0</h3>
+                    </div>
+
+                </article>
+
+
+                <!-- IN PROGRESS -->
+                <article class="dashboard-card">
+
+                   
+
+                    <div>
+                        <p>In Progress</p>
+                        <h3 id="progress-count">0</h3>
+                    </div>
+
+                </article>
+
+
+                <!-- COMPLETED -->
+                <article class="dashboard-card">
+
+                   
+
+                    <div>
+                        <p>Completed</p>
+                        <h3 id="completed-count">0</h3>
+                    </div>
+
+                </article>
+
+
+                <!-- COMPLETION RATE -->
+                <article class="dashboard-card completion-card">
+
+                  
+
+                    <div class="completion-content">
+
+                        <p>Completion Rate</p>
+
+                        <h3 id="completion-rate">0%</h3>
+
+                        <div class="completion-track">
+
+                            <div
+                                class="completion-bar"
+                                id="completion-bar"
+                                style="width: 0%">
+                            </div>
+
+                        </div>
+
+                        <small id="completion-progress">
+                            0 of 0 tickets completed
+                        </small>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- MANAGE RECORDS -->
+        <section class="manage-section" id="manage">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>Manage Support Tickets</h2>
+
+                    <p>
+                        Create, view, update and delete IT support tickets.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- FEEDBACK MESSAGE -->
+            <div
+                id="message"
+                class="message"
+                role="status"
+                aria-live="polite"
+                hidden>
+            </div>
+
+
+            <!-- FORM -->
+            <div class="content-card">
+
+                <div class="card-heading">
+
+                    <h3 id="form-heading">Create New Ticket</h3>
+
+                    <p>
+                        Enter the details of the technical problem.
+                    </p>
+
+                </div>
+
+
+                <form id="ticket-form">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+
+                            <label for="title">Ticket Title</label>
+
+                            <input
+                                type="text"
+                                id="title"
+                                name="title"
+                                placeholder="e.g. Computer not connecting to Wi-Fi"
+                                minlength="3"
+                                maxlength="80"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="category">Category</label>
+
+                            <select
+                                id="category"
+                                name="category"
+                                required
+                            >
+
+                                <option value="">Select a category</option>
+
+                                <option value="Hardware">Hardware</option>
+
+                                <option value="Software">Software</option>
+
+                                <option value="Network">Network</option>
+
+                                <option value="Internet">Internet</option>
+
+                                <option value="Account Access">Account Access</option>
+
+                                <option value="Other">Other</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group full-width">
+
+                            <label for="description">Description</label>
+
+                            <textarea
+                                id="description"
+                                name="description"
+                                rows="4"
+                                placeholder="Describe the technical problem..."
+                                minlength="5"
+                                maxlength="300"
+                                required
+                            ></textarea>
+
+                            <small class="input-help">
+                                Maximum 300 characters.
+                            </small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="status">Ticket Status</label>
+
+                            <select id="status" name="status" required>
+
+                                <option value="Pending">Pending</option>
+
+                                <option value="In progress">In progress</option>
+
+                                <option value="Completed">Completed</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-actions">
+
+                        <button
+                            type="submit"
+                            id="submit-button"
+                            class="primary-button"
+                        >
+                            Create Ticket
+                        </button>
+
+
+                        <button
+                            type="button"
+                            id="cancel-edit"
+                            class="secondary-button"
+                            hidden
+                        >
+                            Cancel Edit
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- RECORDS TABLE -->
+            <div class="content-card records-card">
+
+                <div class="records-header">
+
+                    <div class="card-heading">
+
+                        <h3>Support Ticket Records</h3>
+
+                        <p>
+                            View and manage all submitted support tickets.
+                        </p>
+
+                    </div>
+
+                    <span class="record-count" id="record-count">
+                        0 records
+                    </span>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTER -->
+                <div class="filter-container">
+
+                    <div class="form-group search-group">
+
+                        <label for="search">Search by title</label>
+
+                        <input
+                            type="search"
+                            id="search"
+                            placeholder="Search tickets..."
+                        >
+
+                    </div>
+
+
+                    <div class="form-group filter-group">
+
+                        <label for="filter-status">Filter by status</label>
+
+                        <select id="filter-status">
+
+                            <option value="All">All statuses</option>
+
+                            <option value="Pending">Pending</option>
+
+                            <option value="In progress">In progress</option>
+
+                            <option value="Completed">Completed</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TABLE -->
+                <div class="table-container">
+
+                    <table id="records-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>ID</th>
+                                <th>Ticket Reference</th>
+                                <th>Title</th>
+                                <th>Category</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="records-body">
+
+                            <!-- JavaScript displays records here -->
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+     
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+
+    <div class="section-heading">
+        <div>
+            <h2>About This Project</h2>
+            <p>
+                Information about the IT Support Desk application.
+            </p>
+        </div>
+    </div>
+
+    <div class="content-card about-card">
+
+        <h3>Mulungushi IT Support Desk</h3>
+
+        <p>
+            The IT Support Desk is a web-based campus technology
+            support management system developed to help students
+            and staff report technical problems and monitor their
+            progress.
+        </p>
+
+        <p>
+            Users can create support tickets, view ticket details,
+            update existing tickets, delete records, search by
+            title and filter tickets according to status.
+            The application uses a Node.js REST API connected
+            to an SQLite database.
+        </p>
+
+        <h4>How to Use the System</h4>
+
+        <ol>
+            <li>Open Manage Support Tickets.</li>
+            <li>Enter the ticket title, category, description
+                and status.</li>
+            <li>Click Create Ticket to submit a new request.</li>
+            <li>Use View to see ticket details.</li>
+            <li>Use Edit to update an existing ticket.</li>
+            <li>Use Delete to remove a ticket after confirmation.</li>
+            <li>Use the search and status filters to find records.</li>
+        </ol>
+
+        <div class="about-details">
+
+            <div>
+                <strong>Project:</strong>
+                <span>Activity 8 - Frontend and Backend Integration</span>
+            </div>
+
+            <div>
+                <strong>Student Number:</strong>
+                <span>202511983</span>
+            </div>
+
+            <div>
+                <strong>Frontend:</strong>
+                <span>HTML5, CSS3 and JavaScript</span>
+            </div>
+
+            <div>
+                <strong>Backend:</strong>
+                <span>Node.js and Express.js REST API</span>
+            </div>
+
+            <div>
+                <strong>Database:</strong>
+                <span>SQLite</span>
+            </div>
+
+        </div>
+
+        <h4>Backend Resources</h4>
+
+        <p>
+            <strong>API Documentation:</strong>
+            <a href="https://mulungushi-it-support-desk.onrender.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                View API Guide
+            </a>
+        </p>
+
+        <p>
+            <strong>API Health Check:</strong>
+            <a href="https://mulungushi-it-support-desk.onrender.com/health"
+               target="_blank"
+               rel="noopener noreferrer">
+                Check Backend Status
+            </a>
+        </p>
+
+    </div>
+
+</section>
+
+
+    </main>
+
+
+    <!-- VIEW RECORD DIALOG -->
+    <dialog id="record-dialog" class="record-dialog">
+
+        <div class="dialog-header">
+
+            <div>
+                <span class="dialog-label">TICKET DETAILS</span>
+                <h2>Support Ticket Information</h2>
+            </div>
+
+            <button
+                type="button"
+                id="close-dialog"
+                class="close-button"
+                aria-label="Close dialog"
+            >
+                &times;
+            </button>
+
+        </div>
+
+
+        <div class="dialog-content">
+
+            <div class="detail-item">
+                <span>Record ID</span>
+                <strong id="view-id"></strong>
+            </div>
+
+            <div class="detail-item">
+                <span>Ticket Reference</span>
+                <strong id="view-reference"></strong>
+            </div>
+
+            <div class="detail-item">
+                <span>Title</span>
+                <strong id="view-title"></strong>
+            </div>
+
+            <div class="detail-item">
+                <span>Category</span>
+                <strong id="view-category"></strong>
+            </div>
+
+            <div class="detail-item">
+                <span>Description</span>
+                <p id="view-description"></p>
+            </div>
+
+            <div class="detail-item">
+                <span>Status</span>
+                <strong id="view-status"></strong>
+            </div>
+
+        </div>
+
+    </dialog>
+
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+
+        <p>
+            &copy; 2026 IT Support Desk.
+            Campus Technology Support System.
+            Student Number:202511983
+        </p>
+
+        <small>Powered by Luan Tech</small>
+
+    </footer>
+
+</body>
+</html>

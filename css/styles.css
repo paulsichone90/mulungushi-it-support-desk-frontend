@@ -1,0 +1,1014 @@
+
+/* =========================================
+   1. GLOBAL SETTINGS
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 30px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: #f4f7fb;
+    color: #1e293b;
+
+    line-height: 1.6;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================================
+   2. HEADER
+========================================= */
+
+.main-header {
+    background-color: #0b1f3a;
+    color: #ffffff;
+
+    padding: 16px 5%;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.header-container {
+    max-width: 1250px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    color: #ffffff;
+}
+
+.luantech-logo {
+    width: 65px;
+    height: 65px;
+
+    object-fit: contain;
+
+    background-color: #ffffff;
+    border-radius: 10px;
+
+    padding: 5px;
+}
+
+.brand-text h1 {
+    font-size: 23px;
+    margin: 0;
+}
+
+.brand-text p {
+    font-size: 13px;
+    margin: 2px 0;
+    color: #dbeafe;
+}
+
+.brand-text small {
+    color: #93c5fd;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   3. NAVIGATION
+========================================= */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.main-nav a {
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: color 0.2s ease;
+}
+
+.main-nav a:hover {
+    color: #60a5fa;
+}
+
+
+/* =========================================
+   4. MAIN CONTAINER
+========================================= */
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+
+    margin: 35px auto;
+}
+
+
+/* =========================================
+   5. HERO SECTION
+========================================= */
+
+.hero-section {
+    background: linear-gradient(
+        120deg,
+        #0b1f3a,
+        #164e8a
+    );
+
+    color: #ffffff;
+
+    border-radius: 15px;
+
+    padding: 55px 45px;
+
+    margin-bottom: 40px;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-label {
+    display: inline-block;
+
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    color: #bfdbfe;
+
+    margin-bottom: 12px;
+}
+
+.hero-content h2 {
+    font-size: 34px;
+    line-height: 1.25;
+
+    margin: 0 0 15px;
+}
+
+.hero-content p {
+    color: #e2e8f0;
+    font-size: 16px;
+
+    max-width: 650px;
+
+    margin-bottom: 25px;
+}
+
+.primary-link {
+    display: inline-block;
+
+    background-color: #ffffff;
+    color: #0b1f3a;
+
+    padding: 12px 20px;
+
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: background-color 0.2s ease;
+}
+
+.primary-link:hover {
+    background-color: #dbeafe;
+}
+
+
+/* =========================================
+   6. SECTION HEADINGS
+========================================= */
+
+.dashboard-section,
+.manage-section,
+.about-section {
+    margin-bottom: 45px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    color: #0b1f3a;
+
+    font-size: 24px;
+
+    margin: 0;
+}
+
+.section-heading p {
+    color: #64748b;
+
+    font-size: 14px;
+
+    margin: 4px 0 0;
+}
+
+
+/* =========================================
+   7. DASHBOARD CARDS
+========================================= */
+
+.dashboard-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.dashboard-card {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    background-color: #ffffff;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+
+    padding: 22px;
+
+    min-height: 115px;
+
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    background-color: #eff6ff;
+
+    border-radius: 10px;
+
+    font-size: 22px;
+}
+
+.dashboard-card p {
+    color: #64748b;
+
+    font-size: 13px;
+
+    margin: 0;
+}
+
+.dashboard-card h3 {
+    color: #0b1f3a;
+
+    font-size: 27px;
+
+    margin: 3px 0 0;
+}
+
+.completion-card {
+    grid-column: span 4;
+
+    min-height: 125px;
+}
+
+.completion-content {
+    width: 100%;
+}
+
+.completion-track {
+    width: 100%;
+    height: 9px;
+
+    background-color: #e2e8f0;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    margin: 10px 0 6px;
+}
+
+.completion-bar {
+    height: 100%;
+
+    background-color: #16a34a;
+
+    border-radius: 20px;
+
+    transition: width 0.3s ease;
+}
+
+.completion-content small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   8. CONTENT CARDS
+========================================= */
+
+.content-card {
+    background-color: #ffffff;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+
+    padding: 25px;
+
+    margin-bottom: 25px;
+
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.card-heading {
+    margin-bottom: 20px;
+}
+
+.card-heading h3 {
+    color: #0b1f3a;
+
+    font-size: 19px;
+
+    margin: 0;
+}
+
+.card-heading p {
+    color: #64748b;
+
+    font-size: 13px;
+
+    margin: 4px 0 0;
+}
+
+
+/* =========================================
+   9. FORM
+========================================= */
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+
+    gap: 7px;
+
+    min-width: 0;
+}
+
+.form-group label {
+    color: #334155;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 11px 13px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+
+    background-color: #ffffff;
+
+    color: #1e293b;
+
+    outline: none;
+
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #2563eb;
+
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+.input-help {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 22px;
+}
+
+
+/* =========================================
+   10. BUTTONS
+========================================= */
+
+.primary-button,
+.secondary-button {
+    border: none;
+
+    border-radius: 7px;
+
+    padding: 11px 20px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    transition: background-color 0.2s ease;
+}
+
+.primary-button {
+    background-color: #0b1f3a;
+    color: #ffffff;
+}
+
+.primary-button:hover {
+    background-color: #164e8a;
+}
+
+.secondary-button {
+    background-color: #e2e8f0;
+    color: #1e293b;
+}
+
+.secondary-button:hover {
+    background-color: #cbd5e1;
+}
+
+
+/* =========================================
+   11. MESSAGES
+========================================= */
+
+.message {
+    padding: 13px 16px;
+
+    border-radius: 7px;
+
+    margin-bottom: 20px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.message.success {
+    background-color: #dcfce7;
+    color: #166534;
+
+    border: 1px solid #86efac;
+}
+
+.message.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+
+    border: 1px solid #fca5a5;
+}
+
+
+/* =========================================
+   12. RECORDS HEADER AND FILTERS
+========================================= */
+
+.records-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-bottom: 20px;
+}
+
+.record-count {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+
+    border-radius: 20px;
+
+    padding: 7px 13px;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+.filter-container {
+    display: grid;
+
+    grid-template-columns: 2fr 1fr;
+
+    gap: 18px;
+
+    margin-bottom: 22px;
+}
+
+
+/* =========================================
+   13. TABLE
+========================================= */
+
+.table-container {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 760px;
+}
+
+thead {
+    background-color: #0b1f3a;
+    color: #ffffff;
+}
+
+th,
+td {
+    text-align: left;
+
+    padding: 14px 12px;
+
+    font-size: 13px;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    font-weight: 700;
+}
+
+tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+tbody td {
+    color: #334155;
+}
+
+.empty-message {
+    text-align: center;
+
+    color: #64748b;
+
+    padding: 30px 15px;
+}
+
+
+/* =========================================
+   14. STATUS BADGES
+========================================= */
+
+.status-badge {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+.status-pending {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.status-progress {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+.status-completed {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+
+/* =========================================
+   15. TABLE ACTION BUTTONS
+========================================= */
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+}
+
+.action-button {
+    border: none;
+
+    border-radius: 5px;
+
+    padding: 6px 9px;
+
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.view-button {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.edit-button {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.delete-button {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+.view-button:hover {
+    background-color: #bfdbfe;
+}
+
+.edit-button:hover {
+    background-color: #fde68a;
+}
+
+.delete-button:hover {
+    background-color: #fecaca;
+}
+
+
+/* =========================================
+   16. ABOUT SECTION
+========================================= */
+
+.about-card h3 {
+    color: #0b1f3a;
+
+    margin-top: 0;
+}
+
+.about-card p {
+    color: #475569;
+
+    font-size: 14px;
+}
+
+.about-details {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+
+    background-color: #f8fafc;
+
+    padding: 20px;
+
+    border-radius: 8px;
+
+    margin-top: 20px;
+}
+
+.about-details div {
+    display: flex;
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+.about-details strong {
+    color: #0b1f3a;
+    font-size: 12px;
+}
+
+.about-details span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   17. RECORD DETAILS DIALOG
+========================================= */
+
+.record-dialog {
+    width: min(550px, 92%);
+
+    border: none;
+    border-radius: 12px;
+
+    padding: 0;
+
+    color: #1e293b;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.record-dialog::backdrop {
+    background-color: rgba(15, 23, 42, 0.65);
+}
+
+.dialog-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    background-color: #0b1f3a;
+    color: #ffffff;
+
+    padding: 22px;
+}
+
+.dialog-label {
+    color: #93c5fd;
+
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.dialog-header h2 {
+    font-size: 19px;
+    margin: 5px 0 0;
+}
+
+.close-button {
+    background: transparent;
+
+    border: none;
+
+    color: #ffffff;
+
+    font-size: 30px;
+
+    line-height: 1;
+}
+
+.close-button:hover {
+    color: #93c5fd;
+}
+
+.dialog-content {
+    padding: 24px;
+}
+
+.detail-item {
+    margin-bottom: 17px;
+}
+
+.detail-item span {
+    display: block;
+
+    color: #64748b;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    margin-bottom: 4px;
+}
+
+.detail-item strong,
+.detail-item p {
+    color: #1e293b;
+
+    font-size: 14px;
+
+    margin: 0;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   18. FOOTER
+========================================= */
+
+.main-footer {
+    background-color: #0b1f3a;
+
+    color: #ffffff;
+
+    text-align: center;
+
+    padding: 25px 15px;
+
+    margin-top: 50px;
+}
+
+.main-footer p {
+    font-size: 13px;
+    margin: 0 0 5px;
+}
+
+.main-footer small {
+    color: #93c5fd;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   19. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .dashboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .completion-card {
+        grid-column: span 2;
+    }
+
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 92%;
+        margin: 22px auto;
+    }
+
+    .main-header {
+        padding: 14px 4%;
+    }
+
+    .brand {
+        gap: 10px;
+    }
+
+    .luantech-logo {
+        width: 52px;
+        height: 52px;
+    }
+
+    .brand-text h1 {
+        font-size: 19px;
+    }
+
+    .brand-text p {
+        font-size: 11px;
+    }
+
+    .main-nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
+    .hero-section {
+        padding: 35px 22px;
+    }
+
+    .hero-content h2 {
+        font-size: 26px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .section-heading h2 {
+        font-size: 21px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .completion-card {
+        grid-column: span 1;
+    }
+
+    .dashboard-card {
+        padding: 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: span 1;
+    }
+
+    .content-card {
+        padding: 18px;
+    }
+
+    .filter-container {
+        grid-template-columns: 1fr;
+    }
+
+    .records-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .about-details {
+        grid-template-columns: 1fr;
+    }
+
+    .record-dialog {
+        width: 94%;
+    }
+
+    .dialog-header,
+    .dialog-content {
+        padding: 18px;
+    }
+
+}
